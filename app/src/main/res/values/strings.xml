@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TikTok Like Loop</string>
+    <string name="accessibility_service_description">Taps the screen on a loop, at the spot and speed you chose, so likes keep being sent on a TikTok LIVE while you watch. It does not read your messages, passwords, or anything you type.</string>
+</resources>
