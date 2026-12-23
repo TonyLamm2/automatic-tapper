@@ -14,7 +14,7 @@ import android.view.accessibility.AccessibilityEvent
  *
  * Android only lets an app tap on other apps through an
  * AccessibilityService with "can perform gestures" turned on,
- * which is why Amanda has to enable this in Settings once.
+ * which is why the user has to enable this in Settings once.
  *
  * The loop is a Handler runnable: tap, wait the chosen interval,
  * tap again, until stopLoop() is called.
